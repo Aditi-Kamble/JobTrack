@@ -17,6 +17,14 @@ JobTrack helps users organize their job search by recording company details, job
 - **Backend Validation:** Validate application data using Mongoose.
 - **Responsive Design:** Supports desktop and mobile screen sizes.
 
+## Application Screenshots
+
+### Dashboard
+![JobTrack Dashboard](screenshots/dashboard.png)
+
+### Job Applications
+![Job Applications List](screenshots/applications.png)
+
 ## Technologies Used
 
 ### Frontend
